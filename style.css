@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background-color: #f8f8f8aa;
+  margin: 0px 20px;
+  top: 20px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Montserrat, poppins, sans-serif;
+}
+
+.links a {
+  text-decoration: none;
+  margin-left: 15px;
+  color: rgba(80, 80, 80, 0.995);
+  font-family: poppins, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+.image {
+  height: 91vh;
+  width: 100%;
+  background-image: url(images/Building.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero {
+  position: absolute;
+  display: flex;
+  top: 18rem;
+  margin-left: 10rem;
+  font-family: "Work Sans", sans-serif;
+  font-size: 25px;
+}
+
+.side-box {
+  position: absolute;
+  margin-left: 65.6rem;
+  background-color: #1926bdfb;
+  color: white;
+  padding: 20px 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 310px;
+  height: 100px;
+  top: 17rem;
+  line-height: 30px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.side-box button {
+  padding: 10px 50px;
+  background-color: black;
+  color: whitesmoke;
+  cursor: pointer;
+}
+
+.side-box p {
+  margin-top: 10px;
+}
+
+.home {
+  margin-bottom: 20px;
+}
+
+/* Content section */
+
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0px 25px;
+}
+
+.about-head {
+  font-family: Montserrat, sans-serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about-des {
+  line-height: 25px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 40px;
+}
+
+.card {
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 300px;
+  height: 165px;
+  border: 2px solid rgba(188, 187, 187, 0.266);
+  border-radius: 5px;
+  line-height: 25px;
+  box-sizing: border-box;
+  padding: 20px;
+  margin-bottom: 50px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* footer Section */
+
+#contact {
+  background-color: #1926bdfb;
+  color: whitesmoke;
+  padding: 30px;
+}
+
+.contact-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  line-height: 30px;
+  color: #ff9500;
+  padding: 30px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+}
+
+.contact-form h4 {
+  font-family: Montserrat, sans-serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.contact-form input {
+  padding: 10px 0px;
+  padding-right: 200px;
+  padding-left: 5px;
+  border-radius: 5px;
+  outline: none;
+  border: 3px inset;
+}
+
+.contact-form textarea {
+  width: 550px;
+  height: 100px;
+  padding: 15px;
+  border-radius: 5px;
+  outline: none;
+  border: 3px inset;
+  margin-bottom: 20px;
+}
+
+.contact-form button {
+  padding: 10px 20px;
+  width: 10rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #ff9500;
+  color: whitesmoke;
+  font-family: "work sans", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 60px;
+  cursor: pointer;
+}
+
+/* Responsiveness for mobile screens or small screens */
+
+/* header section */
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+  }
+  .name {
+    margin-bottom: 15px;
+  }
+  .links {
+    gap: 15px;
+  }
+
+  /* Hero section */
+  .image {
+    height: 70vh;
+  }
+  .hero h1 {
+    font-size: x-large;
+    display: flex;
+    margin-left: -100px;
+    margin-top: -6rem;
+  }
+  .side-box {
+    display: none;
+  }
+
+  /* About section */
+
+  .about-des {
+    padding: 0px 10px;
+    display: block;
+    text-align: center;
+  }
+  .about-des span {
+    margin-left: 0 !important;
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+  }
+  .cards {
+    flex-direction: column;
+    display: block;
+    gap: 20px;
+  }
+
+  /* Footer section */
+
+  .contact-form {
+    display: block;
+  }
+  .contact-form h4 {
+    text-align: center;
+  }
+  .contact-form textarea {
+    width: 330px;
+  }
+  .contact-form p {
+    text-align: center;
+  }
+}
+
+/* Pseudo Classes*/
+
+.links a:hover {
+  color:  #1926bdfb !important;
+  text-decoration: 5px underline #1926bdfb;
+}
+
+.side-box button:hover,
+.side-box button:focus,
+.contact-form button:hover,
+.contact-form button:focus
+{
+    background-color:rgb(29, 176, 12);
+    color: white;
+    box-shadow: 3px 2px 15px rgb(28, 176, 12);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border: 3px solid #ff9500;
+    box-shadow: 0 0 10px #ff9500a7;
+}
+
+/* pseudo-elements */
+
+.about-head,
+.contact-form h4{
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.about-head::after,
+.contact-form h4::after{
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    border-radius: 30px;
+    background-color: #ff9500;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* Keyframes Animation */
+
+.card:hover{
+    animation: swing 2s linear infinite;
+}
+
+@keyframes swing{
+    0%,100%{
+        transform: rotate(0deg);
+    }
+    25%{
+        transform: rotate(-5deg);
+    }
+    75%{
+        transform: rotate(5deg);
+    }
+}
